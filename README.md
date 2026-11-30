@@ -1,6 +1,6 @@
 <img src="assets/banner.png" alt="Hi, I'm Alban" width="100%">
 
-Designer & web developer based in France, currently at [Agence Lümia](https://github.com/agence-lumia).
+Designer & developer based in France, currently at [LümIA](https://ia-lumia.com).
 
 #### What I do
 
@@ -15,11 +15,11 @@ Designer & web developer based in France, currently at [Agence Lümia](https://g
 
 #### Stack
 
-<img src="assets/stack.svg" alt="Figma, HTML, CSS, Sass, Tailwind CSS, JavaScript, TypeScript, React, Next.js, Vite, GSAP, Swiper, PHP, WordPress, MySQL, Linux, Ubuntu, Bash, Nginx, Docker, Traefik, n8n, Claude, OpenAI, Mistral, Gemini, Git, GitHub, VS Code, Notion">
+<img src="assets/stack.svg" alt="Figma, HTML, CSS, Sass, Tailwind CSS, JavaScript, TypeScript, React, Vite, GSAP, Swiper, Node.js, PHP, WordPress, MySQL, .NET, PostgreSQL, Stripe, Linux, Ubuntu, Bash, Nginx, Docker, Traefik, Vitest, Playwright, n8n, Claude, OpenAI, Mistral, Gemini, Git, GitHub, VS Code, Orca, Notion">
 
-#### Learning
+#### Explored
 
-<img src="assets/learning.svg" alt=".NET, Kubernetes, PostgreSQL, Grafana, Prometheus">
+<img src="assets/explored.svg" alt="Kubernetes, Grafana, Prometheus, Redis, Temporal, Jenkins, Python, Go, Lua">
 
 #### Activity
 
